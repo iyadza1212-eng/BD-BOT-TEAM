@@ -1,4 +1,5 @@
-module.exports.config = {
+D
+ odule.exports.config = {
  name: "fixspam",
  version: "1.0.0",
  hasPermssion: 0,
@@ -89,5 +90,4 @@ module.exports.run = async ({ event, api }) => {
  event.threadID
  );
 };D
- );
 };
