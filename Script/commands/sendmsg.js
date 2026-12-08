@@ -24,5 +24,3 @@ module.exports.run = async ({ api, event, args }) => {
 			api.sendMessage(`${api.getCurrentUserID()}`, () =>
 				api.sendMessage("Sent message: " + reason.join(" "), event.threadID)));
 }
-
-}
